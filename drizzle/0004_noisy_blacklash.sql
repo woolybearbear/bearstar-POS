@@ -1,0 +1,2 @@
+ALTER TABLE `products` ADD `salesType` enum('supply','live_animal') DEFAULT 'supply' NOT NULL;--> statement-breakpoint
+ALTER TABLE `saleItems` ADD `salesType` enum('supply','live_animal') DEFAULT 'supply' NOT NULL;

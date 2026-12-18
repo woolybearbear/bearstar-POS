@@ -1,0 +1,1 @@
+ALTER TABLE `staffSessions` ADD `manusOpenId` varchar(64) NOT NULL;

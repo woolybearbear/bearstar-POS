@@ -1,0 +1,1 @@
+ALTER TABLE `saleReturnItems` ADD `restock` boolean DEFAULT true NOT NULL;
