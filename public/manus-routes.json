@@ -1,0 +1,17 @@
+{
+  "routes": [
+    { "path": "/", "title": "營運總覽" },
+    { "path": "/pos", "title": "收銀結帳" },
+    { "path": "/sales", "title": "銷售紀錄" },
+    { "path": "/products", "title": "商品管理" },
+    { "path": "/inventory", "title": "庫存管理" },
+    { "path": "/customers", "title": "會員管理" },
+    { "path": "/suppliers", "title": "供應商" },
+    { "path": "/purchases", "title": "採購進貨" },
+    { "path": "/preorders", "title": "客人預購單" },
+    { "path": "/shifts", "title": "現金班次" },
+    { "path": "/reports", "title": "營運報表" },
+    { "path": "/expenses", "title": "支出記帳" },
+    { "path": "/settings", "title": "系統設定" }
+  ]
+}
